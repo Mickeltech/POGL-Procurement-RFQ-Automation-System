@@ -1,5 +1,5 @@
-POGL Procurement & RFQ Automation System
-📌 Overview
+#POGL Procurement & RFQ Automation System
+##📌 Overview
 This project is a role‑based end‑to‑end procurement and RFQ automation solution built using Microsoft Power Apps, Power Automate, SharePoint Online, and Microsoft Outlook.
 It covers the full procurement lifecycle — from request creation to vendor quotation — while enforcing clear role separation, accountability, and auditability.
 The solution demonstrates how low‑code platforms can be used to design scalable, transparent, and governance‑ready procurement processes.
